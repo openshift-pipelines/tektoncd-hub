@@ -1,5 +1,5 @@
 # --- builder image
-ARG NODEJS_BUILDER=registry.redhat.io/ubi9/nodejs-22@sha256:91a981b3e06080cd8affe1d1d976e2748b61a221c47849955fbb5723824d7c3c
+ARG NODEJS_BUILDER=registry.redhat.io/ubi9/nodejs-22@sha256:282c30d2fbc87a7b9008aace44f530cdca391795b5c217360b5ad94437493cdd
 ARG RUNTIME=registry.access.redhat.com/ubi9/nginx-124@sha256:eee907d1f9b03f6c90f43fdf6279c088408bce57d775e551922dfb0d3dc019ac
 
 FROM $NODEJS_BUILDER AS builder
